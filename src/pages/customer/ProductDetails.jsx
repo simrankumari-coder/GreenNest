@@ -12,7 +12,7 @@ const ProductDetails = () => {
 
     const [showMessage, setShowMessage] = useState("")
     const handleAddToCart = () => {
-        addToCart(product, 1)
+        addToCart(product, count)
         setShowMessage("Product added to the cart successfully")
         setTimeout(() => {
             setShowMessage("");
